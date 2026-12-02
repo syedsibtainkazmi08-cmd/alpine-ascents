@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Alpine Ascents - an educational mountaineering information website.">
+    <title>Alpine Ascents | Mountaineering Information</title>
+    <link rel="icon" type="image/svg+xml" href="logo.svg?v=2">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- HEADER: All menu links move within this one-page application. -->
+    <header class="site-header" id="top">
+        <div class="container header-inner">
+            <a class="brand" href="#home" aria-label="Alpine Ascents home">
+                <span class="brand-mark" aria-hidden="true"><img src="logo.svg" alt="" width="46" height="46"></span>
+                <span class="brand-text">ALPINE <strong>ASCENTS</strong><small>THE MOUNTAIN JOURNAL</small></span>
+            </a>
+            <nav class="desktop-nav" aria-label="Main navigation">
+                <a class="nav-link active" href="#home" onclick="selectMenu('home')">Home</a>
+                <a class="nav-link" href="#learn" onclick="selectMenu('learn')">Explore</a>
+                <a class="nav-link" href="#records" onclick="selectMenu('records')">Records</a>
+                <a class="nav-link" href="#clubs" onclick="selectMenu('clubs')">Clubs & Maps</a>
+                <a class="nav-link" href="#gallery" onclick="selectMenu('gallery')">Gallery</a>
+                <a class="nav-link" href="#updates" onclick="selectMenu('updates')">Updates</a>
+                <a class="nav-link" href="#guidelines" onclick="selectMenu('guidelines')">Guidelines</a>
+            </nav>
+            <div class="header-actions">
+                <div class="visit-pill" title="Demo counter: number of visits from this browser">
+                    <span class="visit-dot"></span> <span class="visit-label">Local visits</span> <strong
+                        id="visitor-count">1</strong>
+                </div>
+                <button class="menu-toggle" id="menu-toggle" onclick="toggleMenu()" aria-label="Open menu"
+                    aria-expanded="false" aria-controls="mobile-nav">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+        <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+            <a class="active" href="#home" onclick="selectMenu('home')">Home</a><a href="#learn"
+                onclick="selectMenu('learn')">Explore</a><a href="#records" onclick="selectMenu('records')">Records</a>
+            <a href="#clubs" onclick="selectMenu('clubs')">Clubs & Maps</a><a href="#gallery"
+                onclick="selectMenu('gallery')">Gallery</a>
+            <a href="#updates" onclick="selectMenu('updates')">Updates</a><a href="#guidelines"
+                onclick="selectMenu('guidelines')">Guidelines</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- HERO -->
+        <section class="hero" id="home" aria-labelledby="hero-heading">
+            <div class="hero-art" aria-hidden="true">
+            </div>
+            <div class="container hero-content">
+                <div class="eyebrow light"><span class="eyebrow-line"></span> DISCOVER THE WORLD ABOVE</div>
+                <h1 id="hero-heading">Find your<br><em>higher ground.</em>
+                </h1>
+                <p>Explore the history, landscapes and remarkable stories of mountaineering — in one beautifully simple
+                    guide.</p>
+                <div class="hero-actions">
+                    <a class="btn btn-accent" href="#learn">Explore mountaineering <span aria-hidden="true">↗</span></a>
+                    <a class="btn btn-outline" href="#clubs">View organizations <span aria-hidden="true">→</span></a>
+                </div>
+            </div>
+            <div class="container hero-bottom">
+                <span>EDUCATION • EXPLORATION • AWARENESS</span>
+                <a href="#intro">SCROLL TO DISCOVER <span aria-hidden="true">↓</span></a>
+            </div>
+        </section>
+
+        <!-- INTRO & FACTS -->
+        <section class="section intro-section" id="intro">
+            <div class="container intro-grid">
+                <div>
+                    <div class="eyebrow">THE GREAT OUTDOORS</div>
+                    <h2>Mountains have stories<br>worth discovering.</h2>
+                </div>
+                <div class="intro-copy">
+                    <p>Mountaineering is the activity of travelling through mountainous terrain and attempting to reach
+                        mountain summits. It combines outdoor exploration with knowledge of weather, terrain, teamwork
+                        and environmental responsibility.</p>
+                    <p>Explore climbing history, mountain environments, world records and the communities that make
+                        mountaineering possible.</p>
+                </div>
+            </div>
+            <div class="container fact-strip">
+                <article><span class="fact-value">8,848.86 <small>m</small></span><span class="fact-label">Height of
+                        Mount Everest</span>
+                </article>
+                <article><span class="fact-value">8,611 <small>m</small></span><span class="fact-label">Height of
+                        K2</span>
+                </article>
+                <article><span class="fact-value">1953</span><span class="fact-label">First confirmed Everest
+                        ascent</span>
+                </article>
+                <article><span class="fact-value">1954</span><span class="fact-label">First confirmed K2 ascent</span>
+                </article>
+            </div>
+            <div class="container source-caption">Historical figures: <a
+                    href="https://www.guinnessworldrecords.com/world-records/highest-mountain" target="_blank"
+                    rel="noopener noreferrer">Guinness World Records</a> · <a
+                    href="https://www.guinnessworldrecords.com/world-records/first-ascent-of-k2" target="_blank"
+                    rel="noopener noreferrer">K2 record</a>
+            </div>
+        </section>
+
+        <!-- LEARN: all five areas in the original requirements -->
+        <section class="section section-cream" id="learn">
+            <div class="container">
+                <div class="section-heading center">
+                    <div class="eyebrow">MOUNTAINEERING ESSENTIALS</div>
+                    <h2>Learn about the mountains</h2>
+                    <p>History, climbing styles, techniques, sheltering and hazards — all explained at an introductory
+                        level.</p>
+                </div>
+                <div class="learn-grid">
+                    <article class="learn-card">
+                        <div class="card-number">01 / HISTORY</div>
+                        <div class="learn-icon">◷</div>
+                        <h3>A history of exploration</h3>
+                        <p>From early Alpine expeditions to major twentieth-century Himalayan ascents, mountaineering
+                            has developed through exploration, science and teamwork.</p>
+                        <a href="#history" class="text-link">Read history <span aria-hidden="true">→</span></a>
+                    </article>
+                    <article class="learn-card">
+                        <div class="card-number">02 / TYPES & STYLES</div>
+                        <div class="learn-icon">△</div>
+                        <h3>Different styles</h3>
+                        <p>Alpine climbing, expedition mountaineering, trekking and rock or ice climbing vary in
+                            terrain, duration and training requirements.</p>
+                        <a href="#styles" class="text-link">Explore styles <span aria-hidden="true">→</span></a>
+                    </article>
+                    <article class="learn-card">
+                        <div class="card-number">03 / TECHNIQUES</div>
+                        <div class="learn-icon">⌖</div>
+                        <h3>Knowledge & teamwork</h3>
+                        <p>Planning, communication, navigation awareness and guidance from qualified professionals are
+                            important parts of mountain travel.</p>
+                        <a href="#techniques" class="text-link">Learn more <span aria-hidden="true">→</span></a>
+                    </article>
+                    <article class="learn-card">
+                        <div class="card-number">04 / SHELTERING</div>
+                        <div class="learn-icon">⌂</div>
+                        <h3>Mountain shelters</h3>
+                        <p>Mountain huts, established camps and prepared emergency plans help people understand shelter
+                            options in changing conditions.</p>
+                        <a href="#sheltering" class="text-link">View sheltering <span aria-hidden="true">→</span></a>
+                    </article>
+                    <article class="learn-card">
+                        <div class="card-number">05 / HAZARDS</div>
+                        <div class="learn-icon">!</div>
+                        <h3>Understanding hazards</h3>
+                        <p>Weather changes, altitude, falling rocks and avalanches are serious risks. Awareness and
+                            expert-led preparation matter.</p>
+                        <a href="#hazards" class="text-link">Review hazards <span aria-hidden="true">→</span></a>
+                    </article>
+                    <article class="learn-card featured-card">
+                        <div class="card-number">THE COMPLETE GUIDE</div>
+                        <div class="big-mark">↗</div>
+                        <h3>Knowledge is part of every journey.</h3>
+                        <p>Browse this educational overview and refer to recognized mountain safety organizations for
+                            current guidance.</p>
+                        <a href="#guidelines" class="text-link">Read general guidelines <span
+                                aria-hidden="true">→</span></a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- HISTORY -->
+        <section class="section" id="history">
+            <div class="container split">
+                <div class="photo-frame"><img src="Hero.avif" alt="Snow-covered Grand Teton mountain range"
+                        loading="lazy"><span class="photo-stamp">A WORLD TO DISCOVER</span>
+                </div>
+                <div class="split-content">
+                    <div class="eyebrow">A LOOK THROUGH TIME</div>
+                    <h2>The history of mountaineering</h2>
+                    <p>People have travelled through mountains for centuries. Recreational mountaineering became
+                        especially prominent in the European Alps, while later expeditions documented major mountain
+                        ascents across the world.</p>
+                    <div class="timeline">
+                        <div><b>Early alpinism</b>
+                            <p>Climbing and mountain exploration become organized activities.</p>
+                        </div>
+                        <div><b>1953 — Everest</b>
+                            <p>Edmund Hillary and Tenzing Norgay make the first confirmed summit ascent.</p>
+                        </div>
+                        <div><b>1954 — K2</b>
+                            <p>Achille Compagnoni and Lino Lacedelli reach K2's summit.</p>
+                        </div>
+                        <div><b>Today</b>
+                            <p>Conservation, better research and safety education play a larger role.</p>
+                        </div>
+                    </div>
+                    <a class="text-link" target="_blank" rel="noopener noreferrer"
+                        href="https://www.guinnessworldrecords.com/world-records/highest-mountain">Explore the verified
+                        Everest record ↗</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- TYPES -->
+        <section class="section section-sand" id="styles">
+            <div class="container">
+                <div class="section-heading">
+                    <div class="eyebrow">WAYS OF EXPLORING</div>
+                    <h2>Types & styles</h2>
+                    <p>Different environments call for different kinds of mountaineering knowledge.</p>
+                </div>
+                <div class="picture-grid">
+                    <article class="picture-card"><img src="First.avif" alt="Snow-covered Dolomite mountain peaks"
+                            loading="lazy">
+                        <div><span>01 / ALPINE</span>
+                            <h3>Alpine climbing</h3>
+                            <p>Mountain routes in alpine terrain, often involving rock, snow or ice.</p>
+                        </div>
+                    </article>
+                    <article class="picture-card"><img src="Second.avif"
+                            alt="Hikers near a tent beside a mountain lake" loading="lazy">
+                        <div><span>02 / EXPEDITION</span>
+                            <h3>Expedition style</h3>
+                            <p>Longer journeys involving group coordination and careful planning.</p>
+                        </div>
+                    </article>
+                    <article class="picture-card"><img src="Third.avif" alt="Rugged mountain silhouettes at sunset"
+                            loading="lazy">
+                        <div><span>03 / SPECIALIZED</span>
+                            <h3>Rock & ice climbing</h3>
+                            <p>Specialized climbing disciplines with their own equipment and training standards.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- TECHNIQUES / SHELTER / HAZARDS -->
+        <section class="section" id="techniques">
+            <div class="container">
+                <div class="section-heading center">
+                    <div class="eyebrow">ESSENTIAL AWARENESS</div>
+                    <h2>Techniques, sheltering & hazards</h2>
+                    <p>A high-level educational overview — not a substitute for qualified instruction.</p>
+                </div>
+                <div class="knowledge-layout">
+                    <article class="knowledge-box"><span class="knowledge-label">TECHNIQUES</span>
+                        <h3>Planning & communication</h3>
+                        <p>Mountain groups assess conditions, understand their route, communicate clearly and make
+                            decisions based on experience and current information.</p>
+                        <ul class="check-list">
+                            <li>Route and weather awareness</li>
+                            <li>Group communication</li>
+                            <li>Equipment checks by trained leaders</li>
+                        </ul>
+                    </article>
+                    <article class="knowledge-box" id="sheltering"><span class="knowledge-label">SHELTERING</span>
+                        <h3>Safe places in the mountains</h3>
+                        <p>Huts and designated camps can provide protection. Shelter decisions depend on conditions,
+                            local guidance and the needs of the group.</p>
+                        <ul class="check-list">
+                            <li>Mountain huts and cabins</li>
+                            <li>Established campsites</li>
+                            <li>Emergency plans and contacts</li>
+                        </ul>
+                    </article>
+                    <article class="knowledge-box warning-box" id="hazards"><span class="knowledge-label">HAZARDS</span>
+                        <h3>Respect changing conditions</h3>
+                        <p>Mountain weather can change quickly. High altitude, avalanches, unstable terrain and limited
+                            visibility can make travel dangerous.</p>
+                        <ul class="check-list">
+                            <li>Severe weather and low visibility</li>
+                            <li>Altitude-related health risks</li>
+                            <li>Rockfall, icefall and avalanches</li>
+                        </ul>
+                    </article>
+                </div>
+                <p class="safety-note">Safety note: this website is for classroom information, not technical climbing
+                    instruction. For real expeditions, follow local authorities and qualified guides. <a
+                        href="https://www.theuiaa.org/safety/climber-safety-advice/" target="_blank"
+                        rel="noopener noreferrer">UIAA Safety Advice ↗</a>
+                </p>
+            </div>
+        </section>
+
+        <!-- RECORDS -->
+        <section class="section records-section" id="records">
+            <div class="container">
+                <div class="section-heading center light-text">
+                    <div class="eyebrow light">MOMENTS IN HISTORY</div>
+                    <h2>Mountaineering records</h2>
+                    <p>Documented achievements from the world's highest peaks.</p>
+                </div>
+                <div class="record-grid">
+                    <article class="record-card"><span>HIGHEST MOUNTAIN</span><strong>8,848.86 <small>m</small></strong>
+                        <h3>Mount Everest</h3>
+                        <p>The highest mountain above sea level.</p>
+                        <a href="https://www.guinnessworldrecords.com/world-records/highest-mountain" target="_blank"
+                            rel="noopener noreferrer">Verify record ↗</a>
+                    </article>
+                    <article class="record-card"><span>SECOND HIGHEST</span><strong>8,611 <small>m</small></strong>
+                        <h3>K2</h3>
+                        <p>The second-highest mountain on Earth.</p>
+                        <a href="https://www.guinnessworldrecords.com/world-records/first-ascent-of-k2" target="_blank"
+                            rel="noopener noreferrer">Verify record ↗</a>
+                    </article>
+                    <article class="record-card"><span>HISTORIC FIRST</span><strong>1953</strong>
+                        <h3>Everest's first ascent</h3>
+                        <p>Hillary and Norgay reach the summit on 29 May.</p>
+                        <a href="https://www.guinnessworldrecords.com/world-records/first-ascent-of-mount-everest"
+                            target="_blank" rel="noopener noreferrer">Verify record ↗</a>
+                    </article>
+                    <article class="record-card"><span>WINTER MILESTONE</span><strong>2021</strong>
+                        <h3>K2 winter summit</h3>
+                        <p>A team of 10 Nepalese climbers reaches K2 in winter.</p>
+                        <a href="https://www.guinnessworldrecords.com/world-records/665319-first-winter-ascent-of-k2"
+                            target="_blank" rel="noopener noreferrer">Verify record ↗</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- CLUBS / GEOLOCATION / MAP -->
+        <section class="section" id="clubs">
+            <div class="container">
+                <div class="section-heading">
+                    <div class="eyebrow">AROUND THE WORLD</div>
+                    <h2>Clubs & organizations</h2>
+                    <p>Learn about recognized mountain organizations and explore their public office locations on the
+                        map.</p>
+                </div>
+                <div class="clubs-layout">
+                    <div class="club-list">
+                        <button type="button" class="club-item selected" data-club="0" onclick="showClub(0)"
+                            aria-pressed="true"><span class="club-flag">NP</span><span><strong>Nepal Mountaineering
+                                    Association</strong><small>Kathmandu, Nepal</small></span><span
+                                class="club-arrow">↗</span></button>
+                        <button type="button" class="club-item" data-club="1" onclick="showClub(1)"
+                            aria-pressed="false"><span class="club-flag">US</span><span><strong>American Alpine
+                                    Club</strong><small>Golden, Colorado, USA</small></span><span
+                                class="club-arrow">↗</span></button>
+                        <button type="button" class="club-item" data-club="2" onclick="showClub(2)"
+                            aria-pressed="false"><span class="club-flag">UK</span><span><strong>British Mountaineering
+                                    Council</strong><small>Manchester, United Kingdom</small></span><span
+                                class="club-arrow">↗</span></button>
+                        <div class="club-info">
+                            <div class="eyebrow">SELECTED ORGANIZATION</div>
+                            <h3 id="club-name">Nepal Mountaineering Association</h3>
+                            <p id="club-description">A national mountain organization supporting mountaineering-related
+                                activities and education in Nepal.</p>
+                            <p class="address-text" id="club-address">Kathmandu, Nepal</p>
+                            <div class="club-actions"><a id="club-official" href="https://www.nepalmountaineering.org/"
+                                    target="_blank" rel="noopener noreferrer" class="text-link">Official information
+                                    ↗</a><a id="open-map"
+                                    href="https://www.google.com/maps/search/?api=1&query=Nepal%20Mountaineering%20Association%2C%20Kathmandu%2C%20Nepal"
+                                    target="_blank" rel="noopener noreferrer" class="text-link">Open map ↗</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="map-frame">
+                        <iframe id="club-map" loading="lazy"
+                            title="Map showing public headquarters of selected mountaineering organization"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            src="https://www.google.com/maps?q=Nepal%20Mountaineering%20Association%2C%20Kathmandu%2C%20Nepal&output=embed">
+                        </iframe>
+                        <div class="map-foot"><span>◎ Public office location</span><span>Google Maps • internet
+                                required</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SUCCESS STORIES -->
+        <section class="section section-cream" id="stories">
+            <div class="container stories-layout">
+                <div class="stories-copy">
+                    <div class="eyebrow">SUCCESS STORIES</div>
+                    <h2>Historic summits.<br>Lasting inspiration.</h2>
+                    <p>These are verified milestones in mountaineering history, included as educational success stories
+                        from historic expeditions.</p>
+                    <a class="btn btn-dark" href="#records">Explore records <span aria-hidden="true">→</span></a>
+                </div>
+                <div class="story-list">
+                    <article><span>1953</span>
+                        <div>
+                            <h3>Everest: A historic first</h3>
+                            <p>Edmund Hillary and Tenzing Norgay successfully reach the summit.</p>
+                        </div>
+                    </article>
+                    <article><span>1954</span>
+                        <div>
+                            <h3>K2: First successful summit</h3>
+                            <p>Achille Compagnoni and Lino Lacedelli complete the first ascent.</p>
+                        </div>
+                    </article>
+                    <article><span>2021</span>
+                        <div>
+                            <h3>K2: First winter ascent</h3>
+                            <p>A team of 10 Nepalese climbers reaches the summit in winter.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALLERY: image filters and videos -->
+        <section class="section" id="gallery">
+            <div class="container">
+                <div class="section-heading section-heading-row">
+                    <div>
+                        <div class="eyebrow">THE VIEW FROM ABOVE</div>
+                        <h2>Photo & video gallery</h2>
+                        <p>Mountain photography and educational videos.</p>
+                    </div>
+                    <div class="filter-buttons" aria-label="Filter gallery"><button type="button"
+                            class="filter-btn active" data-filter="all" onclick="filterGallery('all')"
+                            aria-pressed="true">All</button><button type="button" class="filter-btn" data-filter="peaks"
+                            onclick="filterGallery('peaks')" aria-pressed="false">Peaks</button><button type="button"
+                            class="filter-btn" data-filter="journeys" onclick="filterGallery('journeys')"
+                            aria-pressed="false">Journeys</button>
+                    </div>
+                </div>
+                <div class="gallery-grid"><button type="button" class="gallery-item large" data-category="peaks"
+                        data-caption="The high peaks" aria-label="View high peaks photo"
+                        onclick="openPicture(this)"><img
+                            src="4th.avif"
+                            alt="Snowy peaks beneath a blue sky" loading="lazy"><span>The high peaks
+                            ↗</span></button><button type="button" class="gallery-item" data-category="journeys"
+                        data-caption="Camp in the mountains" aria-label="View mountain campsite photo"
+                        onclick="openPicture(this)"><img
+                            src="5th.avif"
+                            alt="Tent and backpack at a rocky mountain campsite" loading="lazy"><span>Mountain camp
+                            ↗</span></button><button type="button" class="gallery-item" data-category="peaks"
+                        data-caption="Glacier landscape" aria-label="View glacier photo"
+                        onclick="openPicture(this)"><img
+                            src="6th.avif"
+                            alt="Hikers crossing an alpine glacier" loading="lazy"><span>Glacier views
+                            ↗</span></button><button type="button" class="gallery-item" data-category="journeys"
+                        data-caption="Beyond the valley" aria-label="View valley photo" onclick="openPicture(this)"><img
+                            src="7th.avif"
+                            alt="Green alpine valley and snowy peaks" loading="lazy"><span>Beyond the valley
+                            ↗</span></button><button type="button" class="gallery-item" data-category="peaks"
+                        data-caption="Summit at dusk" aria-label="View summit photo" onclick="openPicture(this)"><img
+                            src="8th.avif"
+                            alt="Pale mountain ridges at dusk" loading="lazy"><span>Summit at dusk ↗</span></button>
+                </div>
+                <div class="video-heading">
+                    <h3>Videos to explore</h3>
+                    <p>Educational talks and documentary storytelling from National Geographic (internet required).</p>
+                </div>
+                <div class="video-grid">
+                    <div class="video-card">
+                        <iframe loading="lazy" title="The Call of Everest - National Geographic Live"
+                            src="https://www.youtube-nocookie.com/embed/megSEXmV0nQ"
+                            referrerpolicy="strict-origin-when-cross-origin"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowfullscreen>
+                        </iframe>
+                        <div>
+                            <h4>The Call of Everest</h4>
+                            <p>National Geographic Live • history and the future of Everest</p>
+                            <a class="text-link" href="https://www.youtube.com/watch?v=megSEXmV0nQ" target="_blank"
+                                rel="noopener noreferrer">Watch on YouTube ↗</a>
+                        </div>
+                    </div>
+                    <div class="video-card">
+                        <iframe loading="lazy"
+                            title="How Black Climbers Are Closing the Adventure Gap - National Geographic"
+                            src="https://www.youtube-nocookie.com/embed/KMgRULJWG9o"
+                            referrerpolicy="strict-origin-when-cross-origin"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowfullscreen>
+                        </iframe>
+                        <div>
+                            <h4>Climbers and community</h4>
+                            <p>National Geographic • a conversation about inclusion and mountaineering</p>
+                            <a class="text-link" href="https://www.youtube.com/watch?v=KMgRULJWG9o" target="_blank"
+                                rel="noopener noreferrer">Watch on YouTube ↗</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- NEWS: accurate dated linked source articles, not auto-updating -->
+        <section class="section section-sand" id="updates">
+            <div class="container">
+                <div class="section-heading section-heading-row">
+                    <div>
+                        <div class="eyebrow">FIELD JOURNAL</div>
+                        <h2>Latest developments</h2>
+                        <p>Recent source-linked articles, selected for this project in November 2026.</p>
+                    </div>
+                    <a class="text-link" href="https://www.theuiaa.org/newsroom/" target="_blank"
+                        rel="noopener noreferrer">Visit UIAA newsroom ↗</a>
+                </div>
+                <div class="news-grid">
+                    <article class="news-card"><span class="news-date">11 NOV 2026 • ENVIRONMENT</span>
+                        <h3>UIAA publishes its 2025 Carbon Footprint Report</h3>
+                        <p>Updates from the international federation reflect growing attention to sustainability and
+                            environmental impact.</p>
+                        <a href="https://www.theuiaa.org/" target="_blank" rel="noopener noreferrer">Read at UIAA ↗</a>
+                    </article>
+                    <article class="news-card"><span class="news-date">31 OCT 2026 • COMMUNITY</span>
+                        <h3>Review of the 2026 UIAA General Assembly</h3>
+                        <p>Member organizations discussed safety, development and collaboration at the general assembly.
+                        </p>
+                        <a href="https://www.theuiaa.org/newsroom/" target="_blank" rel="noopener noreferrer">Read at
+                            UIAA ↗</a>
+                    </article>
+                    <article class="news-card"><span class="news-date">24 OCT 2026 • CONSERVATION</span>
+                        <h3>Mountain Protection Award winners recognized</h3>
+                        <p>The federation highlighted projects helping protect mountain communities and environments.
+                        </p>
+                        <a href="https://www.theuiaa.org/uiaa-mountain-protection-award-winners-recognised-at-prestigious-ceremony/"
+                            target="_blank" rel="noopener noreferrer">Read full story ↗</a>
+                    </article>
+                </div>
+                <p class="source-caption">Note: these are dated news highlights, not an automatic real-time feed. Open
+                    the source links for newer information.</p>
+            </div>
+        </section>
+
+        <!-- GUIDELINES -->
+        <section class="section" id="guidelines">
+            <div class="container guide-layout">
+                <div class="guide-visual"><img
+                        src="9th.avif"
+                        alt="Tent in a rocky mountain valley" loading="lazy">
+                    <div class="guide-visual-caption"><span>THE MOUNTAIN CODE</span><strong>Respect nature. Value
+                            safety.</strong>
+                    </div>
+                </div>
+                <div class="guide-body">
+                    <div class="eyebrow">GENERAL GUIDELINES</div>
+                    <h2>Be informed. Be responsible.</h2>
+                    <p>These general awareness points are based on the need for safe, respectful travel in mountain
+                        environments.</p>
+                    <div class="accordion">
+                        <details open>
+                            <summary>Check trusted local information <span>+</span>
+                            </summary>
+                            <p>Weather, route access and environmental conditions change. Use current official
+                                information and listen to local authorities.</p>
+                        </details>
+                        <details>
+                            <summary>Put experience and training first <span>+</span>
+                            </summary>
+                            <p>Technical mountain activities require qualified instruction, suitable supervision and
+                                safety assessment.</p>
+                        </details>
+                        <details>
+                            <summary>Respect natural environments <span>+</span>
+                            </summary>
+                            <p>Protect wildlife, reduce waste and follow local conservation rules while visiting natural
+                                areas.</p>
+                        </details>
+                        <details>
+                            <summary>Think about the whole group <span>+</span>
+                            </summary>
+                            <p>Clear communication, appropriate support and attention to others' wellbeing are essential
+                                group responsibilities.</p>
+                        </details>
+                    </div>
+                    <a class="text-link" href="https://www.theuiaa.org/safety/climber-safety-advice/" target="_blank"
+                        rel="noopener noreferrer">Read UIAA safety information ↗</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="end-banner">
+            <div class="container">
+                <div class="eyebrow light">KEEP EXPLORING</div>
+                <h2>Every mountain has a story.</h2>
+                <p>Discover the people, places and lessons behind the world's most extraordinary landscapes.</p>
+                <a class="btn btn-accent" href="#home">Back to the top ↑</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-row">
+            <div><a class="footer-brand" href="#home"><img src="logo.svg" alt="" width="38" height="38"><span>ALPINE
+                        <strong>ASCENTS</strong></span></a>
+                <p>Educational eProject website. Not affiliated with the real Alpine Ascents company.</p>
+            </div>
+            <div>
+                <p><strong>Quick links</strong>
+                </p>
+                <a href="#history">History</a><a href="#clubs">Organizations</a><a href="#gallery">Gallery</a><a
+                    href="#guidelines">Guidelines</a>
+            </div>
+            <div>
+                <p><strong>References</strong>
+                </p>
+                <a href="https://www.theuiaa.org/" target="_blank" rel="noopener noreferrer">UIAA</a><a
+                    href="https://www.guinnessworldrecords.com/" target="_blank" rel="noopener noreferrer">Guinness
+                    World Records</a>
+            </div>
+        </div>
+        <div class="container photo-credits">
+            <details>
+                <summary>Photography credits (Unsplash) <span>+</span>
+                </summary>
+                <ul>
+                    <li><a href="10th.avif"
+                            target="_blank" rel="noopener noreferrer">Katherina Lipatnikova / Hero</a>
+                    </li>
+                    <li><a href="11th.avif"
+                            target="_blank" rel="noopener noreferrer">Jeremy Bishop / History</a>
+                    </li>
+                    <li><a href="12th.avif"
+                            target="_blank" rel="noopener noreferrer">Marek Piwnicki / Alpine</a>
+                    </li>
+                    <li><a href="13th.avif"
+                            target="_blank" rel="noopener noreferrer">Hanna Lazar / Expedition</a>
+                    </li>
+                    <li><a href="14.avif"
+                            target="_blank" rel="noopener noreferrer">Jonathan Letniak / Rock</a>
+                    </li>
+                    <li><a href="15.avif"
+                            target="_blank" rel="noopener noreferrer">Lorin Both / Peaks</a>
+                    </li>
+                    <li><a href="16.avif"
+                            target="_blank" rel="noopener noreferrer">Mazin Omron / Camp</a>
+                    </li>
+                    <li><a href="17.avif"
+                            target="_blank" rel="noopener noreferrer">Irvin Aloise / Glacier</a>
+                    </li>
+                    <li><a href="18.avif"
+                            target="_blank" rel="noopener noreferrer">Christopher Politano / Valley</a>
+                    </li>
+                    <li><a href="19.avif"
+                            target="_blank" rel="noopener noreferrer">Nathan Anderson / Dusk</a>
+                    </li>
+                    <li><a href="20.avif" target="_blank"
+                            rel="noopener noreferrer">Hanna Lazar / Guide</a>
+                    </li>
+                    <li><a href="21.avif"
+                            target="_blank" rel="noopener noreferrer">Jacob Castle / End</a>
+                    </li>
+                </ul>
+            </details>
+        </div>
+        <div class="container footer-bottom"><span>© <span id="copyright-year">2026</span> Alpine Ascents Student
+                Project</span><span>Made with HTML • CSS • JavaScript</span>
+        </div>
+    </footer>
+
+    <!-- TICKER: live time, date, and user-provided location -->
+    <div class="live-ticker" aria-label="Live date time and location">
+        <div class="ticker-title">LIVE INFO <span class="pulse-dot"></span>
+        </div>
+        <div class="ticker-window">
+            <div class="ticker-track"><span id="ticker-info">Loading current date and time...</span><span
+                    aria-hidden="true" id="ticker-info-repeat">Loading current date and time...</span>
+            </div>
+        </div>
+        <button class="location-btn" type="button" id="location-btn" onclick="getLocation()"
+            aria-label="Show my location" title="Share your location to display coordinates">◎ <span>My
+                location</span></button>
+    </div>
+    <dialog id="image-modal" onclick="closeOutside(event)" class="image-modal" aria-labelledby="modal-caption"><button
+            type="button" id="close-modal" onclick="closePicture()" class="close-modal"
+            aria-label="Close image">×</button><img id="modal-image"
+            src="22.avif"
+            alt="Expanded mountain photograph">
+        <p id="modal-caption">
+        </p>
+    </dialog>
+    <script src="script.js" defer></script>
+</body>
+
+</html>
